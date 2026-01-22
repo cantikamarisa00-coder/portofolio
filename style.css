@@ -1,0 +1,16 @@
+.jumbotron {
+  padding-top: 6rem;
+  background-color: rgba(221, 61, 122, 0.658);
+}
+
+#projects {
+  background-color: rgba(221, 61, 122, 0.658);
+}
+section {
+  padding-top: 3rem;
+}
+
+svg {
+  display: block;
+  width: 100%;
+}
